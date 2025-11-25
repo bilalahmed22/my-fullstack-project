@@ -1,0 +1,27 @@
+<nav class="sb-topnav navbar navbar-expand navbar-dark bg-dark">
+
+  <a class="navbar-brand ps-3" href="index.html">Cruds App</a>
+
+  <button class="btn btn-link btn-sm order-1 order-lg-0 me-4 me-lg-0" 
+          id="sidebarToggle">
+    <i class="fas fa-bars"></i>
+  </button>
+
+  <!-- Removed the empty form -->
+
+ <ul class="navbar-nav ms-auto me-3 me-lg-4">
+  <li class="nav-item dropdown">
+    <button class="nav-link dropdown-toggle btn p-0" (click)="toggleDropdown()">
+      <i class="fas fa-user fa-fw"></i>
+    </button>
+
+    <ul class="dropdown-menu dropdown-menu-end"
+        id="userDropdownMenu"
+        [class.show]="dropdownOpen">
+      <li><hr class="dropdown-divider"/></li>
+      <li><a class="dropdown-item" (click)="logout()">Logout</a></li>
+    </ul>
+  </li>
+</ul>
+
+</nav>
